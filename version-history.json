@@ -12,6 +12,7 @@
     { "version": "v0.7.0", "files": [] },
     { "version": "v0.7.1", "files": [] },
     { "version": "v0.8.0", "files": [] },
-    { "version": "v0.8.1", "files": [] }
+    { "version": "v0.8.1", "files": [] },
+    { "version": "v0.8.2", "files": ["/system/lib64/libberberis_arm64.so", "/system_ext/priv-app/MultiDisplayProvider/MultiDisplayProvider.apk", "/system_ext/priv-app/MultiDisplayProvider/oat/x86_64/MultiDisplayProvider.odex", "/system_ext/priv-app/MultiDisplayProvider/oat/x86_64/MultiDisplayProvider.vdex", "lib64/libandroid-emu-shared.dll", "lib64/libgfxstream_backend.dll", "qemu/windows-x86_64/qemu-system-x86_64.exe", "qsn.exe"] }
   ]
 }
